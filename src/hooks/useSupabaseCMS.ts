@@ -116,10 +116,22 @@ export function useSupabaseCMS() {
   const handleUpdateProjects = async (updated: Project[]) => {
     setProjectsContent(updated);
     for (let i = 0; i < updated.length; i++) {
-      const { error } = await supabase.from('projects').upsert({ 
-        ...updated[i], 
+      const p = updated[i];
+      const projectToSave = {
+        id: p.id,
+        title: p.title,
+        category: p.category,
+        year: p.year,
+        image: p.image,
+        description: p.description,
+        story: p.story,
+        demoUrl: p.demoUrl,
+        gallery: p.gallery,
+        tags: p.tags,
+        isVisible: p.isVisible,
         created_at: new Date(Date.now() + i).toISOString() 
-      });
+      };
+      const { error } = await supabase.from('projects').upsert(projectToSave);
       if (error) console.error("Error upserting project:", error);
     }
     const { data: existing } = await supabase.from('projects').select('id');
