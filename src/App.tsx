@@ -231,7 +231,7 @@ export default function App() {
       {/* 1. Navigation Header */}
       <Navigation 
         visibility={sectionVisibility} 
-        brandName={heroContent.companyName}
+        brandName={aboutContent.title.replace(/^About /i, "")}
         contactEmail={contactContent.email}
       />
 
