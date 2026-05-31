@@ -115,35 +115,78 @@ export function useSupabaseCMS() {
 
   const handleUpdateProjects = async (updated: Project[]) => {
     setProjectsContent(updated);
-    const { error: delErr } = await supabase.from('projects').delete().neq('id', '0');
-    if (delErr) console.error("Error deleting projects:", delErr);
-    const toInsert = updated.map((p, idx) => ({ ...p, created_at: new Date(Date.now() + idx).toISOString() }));
-    const { error: insErr } = await supabase.from('projects').insert(toInsert);
-    if (insErr) console.error("Error inserting projects:", insErr);
+    for (let i = 0; i < updated.length; i++) {
+      const { error } = await supabase.from('projects').upsert({ 
+        ...updated[i], 
+        created_at: new Date(Date.now() + i).toISOString() 
+      });
+      if (error) console.error("Error upserting project:", error);
+    }
+    const { data: existing } = await supabase.from('projects').select('id');
+    if (existing) {
+      const updatedIds = updated.map(p => p.id);
+      const toDelete = existing.map(e => e.id).filter(id => !updatedIds.includes(id));
+      for (const id of toDelete) {
+        await supabase.from('projects').delete().eq('id', id);
+      }
+    }
   };
 
   const handleUpdateServices = async (updated: Service[]) => {
     setServicesContent(updated);
-    await supabase.from('services').delete().neq('id', '0');
-    const toInsert = updated.map((s, idx) => ({ ...s, created_at: new Date(Date.now() + idx).toISOString() }));
-    const { error } = await supabase.from('services').insert(toInsert);
-    if (error) console.error("Error saving services:", error);
+    for (let i = 0; i < updated.length; i++) {
+      const { error } = await supabase.from('services').upsert({ 
+        ...updated[i], 
+        created_at: new Date(Date.now() + i).toISOString() 
+      });
+      if (error) console.error("Error upserting service:", error);
+    }
+    const { data: existing } = await supabase.from('services').select('id');
+    if (existing) {
+      const updatedIds = updated.map(p => p.id);
+      const toDelete = existing.map(e => e.id).filter(id => !updatedIds.includes(id));
+      for (const id of toDelete) {
+        await supabase.from('services').delete().eq('id', id);
+      }
+    }
   };
 
   const handleUpdateExperiences = async (updated: ExperienceItem[]) => {
     setExperiencesContent(updated);
-    await supabase.from('experiences').delete().neq('id', '0');
-    const toInsert = updated.map((e, idx) => ({ ...e, created_at: new Date(Date.now() + idx).toISOString() }));
-    const { error } = await supabase.from('experiences').insert(toInsert);
-    if (error) console.error("Error saving experiences:", error);
+    for (let i = 0; i < updated.length; i++) {
+      const { error } = await supabase.from('experiences').upsert({ 
+        ...updated[i], 
+        created_at: new Date(Date.now() + i).toISOString() 
+      });
+      if (error) console.error("Error upserting experience:", error);
+    }
+    const { data: existing } = await supabase.from('experiences').select('id');
+    if (existing) {
+      const updatedIds = updated.map(p => p.id);
+      const toDelete = existing.map(e => e.id).filter(id => !updatedIds.includes(id));
+      for (const id of toDelete) {
+        await supabase.from('experiences').delete().eq('id', id);
+      }
+    }
   };
 
   const handleUpdateFaqs = async (updated: FAQItem[]) => {
     setFaqsContent(updated);
-    await supabase.from('faqs').delete().neq('id', '0');
-    const toInsert = updated.map((f, idx) => ({ ...f, created_at: new Date(Date.now() + idx).toISOString() }));
-    const { error } = await supabase.from('faqs').insert(toInsert);
-    if (error) console.error("Error saving faqs:", error);
+    for (let i = 0; i < updated.length; i++) {
+      const { error } = await supabase.from('faqs').upsert({ 
+        ...updated[i], 
+        created_at: new Date(Date.now() + i).toISOString() 
+      });
+      if (error) console.error("Error upserting faq:", error);
+    }
+    const { data: existing } = await supabase.from('faqs').select('id');
+    if (existing) {
+      const updatedIds = updated.map(p => p.id);
+      const toDelete = existing.map(e => e.id).filter(id => !updatedIds.includes(id));
+      for (const id of toDelete) {
+        await supabase.from('faqs').delete().eq('id', id);
+      }
+    }
   };
 
   const handleUpdateAbout = async (updated: AboutContent) => {
