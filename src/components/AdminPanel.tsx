@@ -482,8 +482,8 @@ export default function AdminPanel({
     const file = e.target.files?.[0];
     if (!file) return;
 
-    // Do not compress SVG files as they are markup-based and already tiny
-    if (file.type === "image/svg+xml") {
+    // Do not compress SVG or GIF files to preserve vectors and animations
+    if (file.type === "image/svg+xml" || file.type === "image/gif") {
       const reader = new FileReader();
       reader.onload = (event) => {
         const result = event.target?.result as string;
