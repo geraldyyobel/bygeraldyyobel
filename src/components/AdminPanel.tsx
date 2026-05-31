@@ -524,8 +524,10 @@ export default function AdminPanel({
         const ctx = canvas.getContext("2d");
         if (ctx) {
           ctx.drawImage(img, 0, 0, width, height);
-          // Compress to JPEG at 70% quality, highly optimized for web display & Supabase storage
-          const compressed = canvas.toDataURL("image/jpeg", 0.7);
+          
+          // Preserve transparency for PNG files, use highly compressed JPEG for others
+          const mimeType = file.type === "image/png" ? "image/png" : "image/jpeg";
+          const compressed = canvas.toDataURL(mimeType, mimeType === "image/jpeg" ? 0.7 : undefined);
           onSuccess(compressed);
         } else {
           onSuccess(originalResult);
