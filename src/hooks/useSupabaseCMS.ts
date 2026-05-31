@@ -71,10 +71,16 @@ export function useSupabaseCMS() {
     setLoading(true);
     try {
       const [
-        { data: hero }, { data: projects }, { data: services },
-        { data: experiences }, { data: faqs }, { data: about },
-        { data: contact }, { data: visibility }, { data: social },
-        { data: config }
+        { data: hero, error: heroErr },
+        { data: projects, error: projectsErr },
+        { data: services, error: servicesErr },
+        { data: experiences, error: experiencesErr },
+        { data: faqs, error: faqsErr },
+        { data: about, error: aboutErr },
+        { data: contact, error: contactErr },
+        { data: visibility, error: visibilityErr },
+        { data: social, error: socialErr },
+        { data: config, error: configErr }
       ] = await Promise.all([
         supabase.from('hero_content').select('*').single(),
         supabase.from('projects').select('*').order('created_at', { ascending: true }),
@@ -88,19 +94,58 @@ export function useSupabaseCMS() {
         supabase.from('site_config').select('*').single()
       ]);
 
+      if (heroErr && heroErr.code !== 'PGRST116') {
+        console.error("Supabase CMS hero_content fetch error:", heroErr.message);
+      }
       if (hero) setHeroContent(hero);
+
+      if (projectsErr) {
+        console.error("Supabase CMS projects fetch error:", projectsErr.message, projectsErr.details);
+      }
       if (projects && projects.length > 0) setProjectsContent(projects);
+
+      if (servicesErr) {
+        console.error("Supabase CMS services fetch error:", servicesErr.message);
+      }
       if (services && services.length > 0) setServicesContent(services);
+
+      if (experiencesErr) {
+        console.error("Supabase CMS experiences fetch error:", experiencesErr.message);
+      }
       if (experiences && experiences.length > 0) setExperiencesContent(experiences);
+
+      if (faqsErr) {
+        console.error("Supabase CMS faqs fetch error:", faqsErr.message);
+      }
       if (faqs && faqs.length > 0) setFaqsContent(faqs);
+
+      if (aboutErr && aboutErr.code !== 'PGRST116') {
+        console.error("Supabase CMS about_content fetch error:", aboutErr.message);
+      }
       if (about) setAboutContent(about);
+
+      if (contactErr && contactErr.code !== 'PGRST116') {
+        console.error("Supabase CMS contact_content fetch error:", contactErr.message);
+      }
       if (contact) setContactContent(contact);
+
+      if (visibilityErr && visibilityErr.code !== 'PGRST116') {
+        console.error("Supabase CMS section_visibility fetch error:", visibilityErr.message);
+      }
       if (visibility) setSectionVisibility(visibility);
+
+      if (socialErr) {
+        console.error("Supabase CMS social_links fetch error:", socialErr.message);
+      }
       if (social && social.length > 0) setSocialLinks(social);
+
+      if (configErr && configErr.code !== 'PGRST116') {
+        console.error("Supabase CMS site_config fetch error:", configErr.message);
+      }
       if (config) setSiteConfig(config);
 
     } catch (error) {
-      console.error("Error fetching data from Supabase:", error);
+      console.error("Unhandled error fetching data from Supabase:", error);
     } finally {
       setLoading(false);
     }
