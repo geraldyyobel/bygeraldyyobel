@@ -237,11 +237,11 @@
   },
   "sectionVisibility": {
     "work": true,
-    "services": true,
-    "experience": true,
-    "faq": true,
+    "services": false,
+    "experience": false,
+    "faq": false,
     "about": true,
-    "contact": true
+    "contact": false
   },
   "socialLinks": [
     {
