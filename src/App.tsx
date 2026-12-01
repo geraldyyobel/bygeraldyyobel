@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
 import Navigation from "./components/Navigation";
 import Hero from "./components/Hero";
 import CaseStudies from "./components/CaseStudies";
@@ -8,11 +8,26 @@ import FAQ from "./components/FAQ";
 import About from "./components/About";
 import ContactBanner from "./components/ContactBanner";
 import Footer from "./components/Footer";
+const AdminPanel = lazy(() => import("./components/AdminPanel"));
 import ProjectDetail from "./components/ProjectDetail";
 import AllProjects from "./components/AllProjects";
+import { useStaticCMS } from "./hooks/useStaticCMS";
 import { siteContent } from "./content";
 
+const {
+  heroContent: DEFAULT_HERO_CONTENT, projectsContent: DEFAULT_PROJECTS,
+  servicesContent: DEFAULT_SERVICES, experiencesContent: DEFAULT_EXPERIENCES,
+  faqsContent: DEFAULT_FAQS, aboutContent: DEFAULT_ABOUT_CONTENT,
+  contactContent: DEFAULT_CONTACT_CONTENT, socialLinks: DEFAULT_SOCIAL_LINKS,
+  siteConfig: DEFAULT_SITE_CONFIG,
+} = siteContent;
+
 export default function App() {
+  // Check hash on initialization
+  const [isAdminView, setIsAdminView] = useState(() => {
+    return window.location.hash === "#admin";
+  });
+
   // Check custom project detail state on initialization
   const [activeProjectDetailId, setActiveProjectDetailId] = useState<string | null>(() => {
     const hash = window.location.hash;
@@ -28,9 +43,27 @@ export default function App() {
   });
 
   const {
-    heroContent, projectsContent, servicesContent, experiencesContent,
-    faqsContent, aboutContent, contactContent, sectionVisibility, socialLinks, siteConfig,
-  } = siteContent;
+    heroContent,
+    projectsContent,
+    servicesContent,
+    experiencesContent,
+    faqsContent,
+    aboutContent,
+    contactContent,
+    sectionVisibility,
+    socialLinks,
+    siteConfig,
+    handleUpdateHero,
+    handleUpdateProjects,
+    handleUpdateServices,
+    handleUpdateExperiences,
+    handleUpdateFaqs,
+    handleUpdateAbout,
+    handleUpdateContact,
+    handleUpdateVisibility,
+    handleUpdateSocialLinks,
+    handleUpdateSiteConfig,
+  } = useStaticCMS();
 
   // Effect to update favicon
   useEffect(() => {
@@ -49,6 +82,7 @@ export default function App() {
   useEffect(() => {
     const handleHashChange = () => {
       const hash = window.location.hash;
+      setIsAdminView(hash === "#admin");
       
       const isProjectDetail = hash.startsWith("#project/");
       const isProjectsList = hash === "#projects";
@@ -108,6 +142,49 @@ export default function App() {
       window.scrollTo(0, 0);
     }
   }, []);
+
+  // Export-only editor: changes are local previews until the JSON is committed.
+  if (isAdminView) {
+    return (
+      <Suspense fallback={<p className="p-8">Membuka editor...</p>}>
+      <AdminPanel
+        content={heroContent}
+        onUpdate={handleUpdateHero}
+        defaultContent={DEFAULT_HERO_CONTENT}
+        projects={projectsContent}
+        onUpdateProjects={handleUpdateProjects}
+        defaultProjects={DEFAULT_PROJECTS}
+        services={servicesContent}
+        onUpdateServices={handleUpdateServices}
+        defaultServices={DEFAULT_SERVICES}
+        experiences={experiencesContent}
+        onUpdateExperiences={handleUpdateExperiences}
+        defaultExperiences={DEFAULT_EXPERIENCES}
+        faqs={faqsContent}
+        onUpdateFaqs={handleUpdateFaqs}
+        defaultFaqs={DEFAULT_FAQS}
+        about={aboutContent}
+        onUpdateAbout={handleUpdateAbout}
+        defaultAbout={DEFAULT_ABOUT_CONTENT}
+        contact={contactContent}
+        onUpdateContact={handleUpdateContact}
+        defaultContact={DEFAULT_CONTACT_CONTENT}
+        visibility={sectionVisibility}
+        onUpdateVisibility={handleUpdateVisibility}
+        socialLinks={socialLinks}
+        onUpdateSocialLinks={handleUpdateSocialLinks}
+        defaultSocialLinks={DEFAULT_SOCIAL_LINKS}
+        siteConfig={siteConfig}
+        onUpdateSiteConfig={handleUpdateSiteConfig}
+        defaultSiteConfig={DEFAULT_SITE_CONFIG}
+        onBackToSite={() => {
+          window.location.hash = "";
+          setIsAdminView(false);
+        }}
+      />
+      </Suspense>
+    );
+  }
 
   // Find active project if we are viewing detail
   const activeProject = activeProjectDetailId 

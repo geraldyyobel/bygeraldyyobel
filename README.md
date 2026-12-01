@@ -31,10 +31,32 @@ Urutan array menentukan urutan tampilan. `isVisible`, `isEnabled`, dan
 `sectionVisibility` mempertahankan perilaku visibilitas komponen yang ada.
 File konten dan aset bersifat publik; jangan masukkan password atau API key.
 
-Dashboard `#admin` yang menyimpan ke Supabase sudah dilepas. Perubahan konten
-dilakukan melalui repository dan deployment ulang. Data di Supabase tidak
-diubah atau dihapus oleh migrasi ini. `supabase-schema.sql` hanya arsip struktur
-lama dan tidak diperlukan untuk menjalankan website.
+## Editor admin
+
+Buka `/#admin` untuk mengedit seluruh konten, gambar, urutan, dan visibilitas.
+Editor ini tidak menggunakan Supabase atau layanan tambahan.
+
+1. Ubah konten di tab yang sesuai.
+2. Gunakan **Terapkan ke Pratinjau** atau **Lihat Pratinjau** untuk mengecek
+   tampilannya di browser saat ini.
+3. Klik **Unduh site.json**. Ekspor mencakup semua bagian dan semua perubahan
+   terbaru di editor, termasuk bagian yang belum diterapkan ke pratinjau.
+4. Ganti `src/content/site.json` di GitHub dengan file unduhan, commit ke `main`,
+   dan tunggu deployment Vercel selesai.
+
+Draf hanya bertahan selama halaman terbuka. Muat ulang halaman mengembalikan
+versi terpublikasi, jadi unduh JSON sebelum menutup atau memuat ulang halaman.
+Gambar unggahan editor disertakan di JSON sebagai data URI; gambar lokal yang
+sudah ada tetap merujuk ke `public/images/content/`.
+
+Editor tidak memiliki akses tulis ke GitHub atau website produksi. Tidak ada
+login semu `admin/admin`: siapa pun dapat membuat pratinjau lokal dari konten
+publik, tetapi hanya pengguna dengan akses GitHub yang bisa mempublikasikan
+perubahan. Tidak ada password atau token GitHub yang disimpan di browser.
+
+Data di Supabase tidak diubah atau dihapus oleh migrasi ini.
+`supabase-schema.sql` hanya arsip struktur lama dan tidak diperlukan untuk
+menjalankan website.
 
 ## Pengembangan
 
