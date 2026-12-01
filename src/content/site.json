@@ -1,0 +1,269 @@
+{
+  "heroContent": {
+    "topLabel": "",
+    "headline": "Freelance web development 3+ years of experience.",
+    "companyName": "Linear",
+    "freelanceMonth": "June",
+    "bannerText": "Designing full-time at **Acetore Indonesia**. Accepting freelance opportunities for **June**."
+  },
+  "projectsContent": [
+    {
+      "id": "job-board",
+      "title": "Artic Travel",
+      "category": "Landing Page",
+      "year": "2023",
+      "image": "https://ik.imagekit.io/1xmkgkrp3/Arctics%20travel/ezgif-69e4f30648b3ea66.gif?updatedAt=1780237607393",
+      "description": "Main landing page for a premium ski and snowboarding travel agency. Designed to help clients plan their ideal winter getaway from the comfort of their homes, featuring an Expedia-inspired user experience and a cool color palette inspired by snowy mountain landscapes.",
+      "story": "Arctic Travels is a premium travel agency specializing in ski and snowboard vacations across the world’s best snowy mountain destinations. The website is designed as the primary entry point for potential clients — the first place where they encounter the Arctic Travels brand and decide whether to start planning their trip. Therefore, the landing page must communicate three key elements at once: inspiration, trust, and ease of action.\n\nThe design is inspired by Expedia, one of the world’s most trusted travel platforms, featuring a clean layout, intuitive navigation, and prominent CTAs. The visuals are dominated by images of skiers, snowy mountains, and ski lifts — carefully selected to build aspiration and spark curiosity. A cool-toned color palette of deep navy, ice blue, and glacier white reinforces the brand identity, aligning with the atmosphere of the cold destinations being offered.",
+      "demoUrl": "https://arctictravels.vercel.app/",
+      "gallery": [
+        "https://ik.imagekit.io/1xmkgkrp3/Arctics%20travel/Screenshot%202026-05-27%20152718.png?updatedAt=1780237595210",
+        "https://ik.imagekit.io/1xmkgkrp3/Arctics%20travel/Screenshot%202026-05-27%20152812.png?updatedAt=1780237593993"
+      ],
+      "tags": "Web App, Systems, Tailwind",
+      "isVisible": true,
+      "location": " ",
+      "role": " ",
+      "originalColor": true
+    },
+    {
+      "id": "portfolio-website",
+      "title": " Ruang Pulih",
+      "category": "Web Application",
+      "year": " 2026",
+      "image": "https://ik.imagekit.io/1xmkgkrp3/Ruang%20Pulih/ezgif.com-video-to-gif-converter.gif?updatedAt=1780239900166",
+      "description": " The RuangPulih app reframe mental health as \"performance wellbeing\" to counter social stigma in Indonesia through a data-driven UI. Its 2-minute Daily Check-in*and Micro-healing Tasks use AI active listening to deliver real-time empathetic responses, while the Weekly Mood Insight dual-line graph uncovers hidden emotional patterns. The entire prototype runs on local storage synced with a CMS, ready for a secure production transition to Supabase with Row Level Security.",
+      "story": "(1) Performance Wellbeing Reframing\nThe application is specifically designed to shift the negative stigma surrounding mental health in Indonesia by positioning itself as a tool for maintaining work performance and employee productivity. Instead of being framed as a platform for illness, it serves as a proactive wellness companion for professional development.\n\n(2) The 2-Minute Daily Check-in Ritual\nThe core feature consists of a fast and interactive daily data entry flow for users. It includes a quick selection of emotional emojis, an adjustable energy level slider on a scale of 1 to 10, and clickable stressor chips to easily identify immediate workplace pressures.\n\n(3) Free Catharsis Section\nComplementing the structured parameters, the application provides an open-ended free-text area. This section allows users to vent their inner thoughts, feelings, and mental burdens safely without any strict formatting constraints.\n\n(4) AI Active Listening Engine\nPowered by advanced artificial intelligence, this feature analyzes the user's free-text entries in real time. Rather than throwing out generic motivational quotes, the AI extracts deep emotions from the text to deliver highly personalized, empathetic responses instantly.\n\n(5) Weekly Mood Insight (The Wow Factora)\nThis analytical feature tracks the user's emotional trends over time using an interactive dual-line graph that displays both mood and energy metrics side by side. It serves as the primary visual output that showcases the long-term value of the daily data.\n\n(6) AI-Generated Emotional Pattern Narrative\nGoing beyond standard visual charts, the AI synthesizes a personalized text summary that uncovers the user's subconscious emotional patterns. For example, it can explicitly identify recurring drops in energy on specific days due to recurring work routines.\n\n(7) Dynamic Micro-healing Tasks\nBased on the psychological analysis of the day, the AI automatically generates 5 highly customized, small recovery instructions. This includes features like a guided box breathing exercise paired with an animated visual countdown timer to reduce cortisol levels.\n\n(8) Smart Notification System\nThe app features a dynamic notification panel driven by 4 automated triggers. These include a 9:00 AM check-in reminder, streak achievements to celebrate consistency, weekly routine insight summaries sent every Monday, and crisis alerts if a low mood is detected for 3 consecutive days.\n\n(9) Early Warning System and Heatmaps\nThe business dashboard maps out the energy levels of various company departments using a color-coded heatmap visualization. It automatically triggers a critical alert if a specific sector shows declining trends indicative of systemic pre-burnout conditions.\n\n(10) Management Actionable Insights\nThe administrative dashboard goes beyond raw numbers by generating concrete, practical intervention steps for leadership. It offers tactical recommendations such as implementing meeting detox days, conducting workload distribution audits, and guiding managers through supportive 1-on-1 check-ins.\n\n(11) Double Check-in Protection Logic\nTo maintain pure data accuracy for backend insights, the user interface features strict date-stamping guard logic. This system check prevents data manipulation by restricting users from submitting duplicate entries on the same day.\n\n(12) Back-Office Administrative CMS\nAn integrated control ecosystem built for system administrators to manage the platform efficiently. It allows authorized staff to view active user statistics, manage user account statuses, review journal entry records, track audit logs of system activity, and seamlessly export full analytical reports into CSV format.",
+      "demoUrl": " https://ruangpulih-1058541366593.asia-southeast1.run.app/",
+      "gallery": [
+        "https://ik.imagekit.io/1xmkgkrp3/Ruang%20Pulih/Screenshot%202026-05-27%20193246.png?updatedAt=1780239897627",
+        "https://ik.imagekit.io/1xmkgkrp3/Ruang%20Pulih/Screenshot%202026-05-27%20193115.png?updatedAt=1780239897150",
+        "https://ik.imagekit.io/1xmkgkrp3/Ruang%20Pulih/Screenshot%202026-05-30%20193607.png?updatedAt=1780239896618",
+        "https://ik.imagekit.io/1xmkgkrp3/Ruang%20Pulih/Screenshot%202026-05-27%20193217.png?updatedAt=1780239896778"
+      ],
+      "tags": "Type, Minimalism, Grid, React",
+      "isVisible": true,
+      "location": "JAKARTA",
+      "role": " ",
+      "originalColor": true
+    },
+    {
+      "id": "beautiful-websites",
+      "title": "Michelle Gobeil",
+      "category": "Landing Page",
+      "year": "2026",
+      "image": "https://ik.imagekit.io/1xmkgkrp3/Michelle%20Gobeil/ezgif.com-video-to-gif-converter.gif?updatedAt=1780239797338",
+      "description": "An SVG-based personal branding logo designed for a children's book illustrator. Created with a hand-lettered aesthetic, it appears as though it was drawn directly with a brush or pencil, complemented by subtle decorative elements inspired by the whimsical world of children's literature. The logo is available in two color variations to accommodate different platforms and branding needs.",
+      "story": "Michelle Gobeil is a children’s book illustrator who is building a professional personal brand presence. She needs a logo that does more than display her name — it must also reflect the essence of her work: imaginative, warm, and full of character. The logo will appear across multiple touchpoints, including websites, social media, and book covers, so it must be visually flexible while remaining strong and recognizable.\n\nThe main challenge of this project is to achieve a truly “hand-drawn” feel — not simply by using a digital calligraphy font, but by simulating brush pressure, natural imperfections of hand-drawn strokes, and the subtle variations in line thickness that exist only in authentic handwriting. This is achieved through a combination of manually crafted SVG paths, turbulence filters for organic texture effects, and small decorative elements inspired by children’s illustration, such as stars, books, or butterflies.",
+      "demoUrl": "https://michellegobeil.vercel.app/",
+      "gallery": [
+        "https://ik.imagekit.io/1xmkgkrp3/Michelle%20Gobeil/Screenshot%202026-05-27%20152236.png?updatedAt=1780239797140",
+        "https://ik.imagekit.io/1xmkgkrp3/Michelle%20Gobeil/Screenshot%202026-05-27%20152330.png?updatedAt=1780239797191"
+      ],
+      "tags": "Curator, Showcase, Fast, CSS",
+      "isVisible": true,
+      "location": " ",
+      "role": " ",
+      "originalColor": true
+    },
+    {
+      "id": "dev-agency",
+      "title": "Mockding by Jay",
+      "category": "Landing Page",
+      "year": "2026",
+      "image": "https://i.postimg.cc/nzNNyLW0/ezgif-com-video-to-gif-converter(3).gif",
+      "description": "Main landing page for Jay's independent rap record label. Clean, urban, and confident in its presentation, the website is primarily designed for artist bookings. It features a streetwear-inspired editorial aesthetic with a bold red-and-black color palette, free from unnecessary visual distractions.",
+      "story": "Mocking by Jay is an independent rap record label managed directly by Jay — a figure who serves as both the face and the spirit of the label. The label represents a diverse roster of artists, meaning its identity continues to evolve with every new talent that joins. After a long period without a visual refresh, it is now time for the website to receive a new look that reflects its true identity: independent, urban, and chill.\n\nThe landing page is designed with a “less is more” philosophy clean, bold, and straight to the point. There are no excessive elements or full-screen imagery. Instead, it relies on strong typography, a confident red-and-black color palette, and a single clear objective: encouraging visitors to book artists immediately. Its aesthetic draws from an editorial streetwear vibe closely tied to rap culture resembling the front page of a prestigious underground music magazine.",
+      "demoUrl": "https://project-78vqr.vercel.app/",
+      "gallery": [],
+      "tags": "Modernism, Engineering, Grayscale",
+      "isVisible": true,
+      "location": " ",
+      "role": " ",
+      "originalColor": true
+    },
+    {
+      "id": "design-agency",
+      "title": "Design by You",
+      "category": "Landing Page",
+      "year": "2026",
+      "image": "https://ik.imagekit.io/1xmkgkrp3/ezgif.com-video-to-gif-converter.gif?updatedAt=1780244169505",
+      "description": "A mobile-first application that digitally replicates the experience of an in-store styling consultation. Designed for women aged 30–65, it features a warm and personalized five-step questionnaire covering style preferences, color choices, favorite brands, sizing, and budget before a stylist curates a tailored selection of clothing for each client.",
+      "story": "Styled by You is a digital application that transfers the entire in-store personal styling consultation experience into an online platform. The background is simple yet critical: the physical store had to temporarily close, while clients still needed the service. The challenge was not merely converting forms into a digital interface, but preserving the sense of personal attention, warmth, and trust that defined the in-store experience.\n\nThe application is designed specifically for women aged 30 to 65, who may not always be highly familiar with technology but deeply value personalized and elegant service. Every UX detail is carefully considered: a single task per screen to avoid confusion, a constantly visible progress bar to help users understand how far they have progressed, and conversational language that feels like interacting with a real stylist rather than filling out an administrative form.",
+      "demoUrl": "https://designbyu.vercel.app/",
+      "gallery": [],
+      "tags": "Animation, Playground, Interaction",
+      "isVisible": true,
+      "location": " ",
+      "role": " ",
+      "originalColor": true
+    },
+    {
+      "id": "project-1780462148209",
+      "title": "Weld - Basketball Academy for Beginners",
+      "category": "Landing Page",
+      "year": "2026",
+      "image": "https://i.postimg.cc/VvDL9nvk/ezgif-com-video-to-gif-converter(2).gif",
+      "description": "Weld is a premium digital educational platform specifically designed for adult men who are beginners and want to master the fundamentals of basketball the right way. Unlike popular social media content that often focuses on acrobatic, flashy moves (hype), Weld champions the vision of \"Science over Hype\"—teaching the game of basketball through a precise, safe, and consistently repeatable biomechanical approach.",
+      "story": "Brand Identity & Design\nWeld embraces a Premium Editorial Design that utilizes a combination of bold serif typography (Arvo) for main headings and clean sans-serif (Inter) for optimal readability across articles and drill instructions. This visual identity is enhanced by a Monochromatic Orange Palette operating entirely within a high-end orange color spectrum, ranging from a soft cream background (#FDF0E6) to a robust signature branding orange (#E8640A) and a deep carbon-black tone (#1A0800). Embodying a Grounded & No-Hype approach, the coaching tone within the content is confident, profound, realistic, and objective—acting as a trusted licensed personal assistant or professional basketball coach.\n\nCore Application Features\nThis single multipage web application comes fully equipped with full-scale, comprehensive interactive modules. Through the Interactive Home Grid, the platform elegantly presents the philosophical manifesto of Weld, complete with an interactive vector diagram of elbow flexibility degrees (90° Elbow Set Shot) that exemplifies angular precision in shooting trajectory. Meanwhile, the Biomechanical Lesson Catalog (Timeless Catalog) offers a comprehensive syllabus covering the Shooting, Dribbling, Footwork, and Defense departments, where each lesson is equipped with interactive step-by-step instructions, objective metric targets, coaching cues, and an integrated Self-Practice Log Sheet that is permanently saved in the user's browser.\n\nFor personalization, the Self-Biometric Assessment (Conformity Assessment) feature functions as a custom 4-day workout plan generator tailored to specific physical errors, such as elbow flare or flat foot. This module incorporates functional joint load parameters based on the user's physical fitness profile to ensure safe training with minimal injury risk (zero joint strain). Furthermore, \"The Weld Way\" Philosophy delivers in-depth articles regarding the biases and pitfalls of modern digital basketball education—such as social media tutorials that are hazardous to adult knee muscles—alongside clear explanations of the fundamental laws of physics in basketball. Finally, the Secure Lifetime License module provides a user-friendly simulation of an SSL-secured lifetime license payment with no hidden monthly subscription fees, while issuing a dynamically renewable, custom Student ID allocation receipt.\n\nTechnical Specifications\nOn the development side, the application's technical specifications are built using React 18+ framework combined with TypeScript for type-safety assurance. For styling, the platform adopts the modern and efficient Tailwind CSS v4. To deliver a dynamic user experience, micro-animations are integrated using motion (motion/react) to create editorial-style page transitions featuring a fluid fade-in and fade-out effect. The entire visual framework is supported by iconography from the developer-friendly lucide-react icon pack.",
+      "demoUrl": "https://basketball-inky-nine.vercel.app/",
+      "gallery": null,
+      "tags": null,
+      "isVisible": true,
+      "location": " ",
+      "role": " ",
+      "originalColor": true
+    },
+    {
+      "id": "creators-shop",
+      "title": "Clear Venus",
+      "category": "Landing Page",
+      "year": "2026",
+      "image": "https://i.postimg.cc/wMRpLnnB/ezgif-com-video-to-gif-converter(1).gif",
+      "description": "Clear Venus is a company that develops new ways for couples to discover the best discounts and coupons. This project involves building a landing page website with the primary goal of increasing brand awareness and clearly communicating what the company offers to its visitors.",
+      "story": "Clear Venus is a company that researches and curates new ways for couples to discover discounts and coupons. By combining a dedicated team with beautiful, refined design, they have built a cloud-powered mobile app that lets users find the best deals on the go.\n\nThis project is a 4-page brand awareness website. The primary goal is to clearly communicate what Clear Venus does, establish credibility, and drive users toward requesting a free sample. The design follows a strict monochromatic orange palette, balancing a premium, aspirational feel with warmth and approachability reflecting the brand's dual identity as both prestigious and accessible.",
+      "demoUrl": "https://clearvenus.vercel.app/",
+      "gallery": [],
+      "tags": "Commerce, Blog, Type, Editorial",
+      "isVisible": true,
+      "location": " ",
+      "role": " ",
+      "originalColor": true
+    }
+  ],
+  "servicesContent": [
+    {
+      "id": "design-arch",
+      "icon": "",
+      "name": "Landing Page",
+      "tech": " React, TypeScript, Vite, Tailwind CSS",
+      "duration": "1 - 3 weeks",
+      "description": "Design and develop modern, responsive landing pages optimized for conversions and user engagement. Includes clean layouts and mobile responsiveness structure using React, TypeScript, Vite, and Tailwind CSS.",
+      "isVisible": true
+    },
+    {
+      "id": "frontend-eng",
+      "icon": " ",
+      "name": "Portfolio Website",
+      "tech": "React, TypeScript, Vite, Tailwind CSS, Framer Motion",
+      "duration": "1 - 2 weeks",
+      "description": " Build professional portfolio websites for freelancers, developers, creatives, and businesses. Features responsive design, smooth animations, project showcases, contact sections, and modern UI/UX to strengthen your personal brand online.",
+      "isVisible": true
+    },
+    {
+      "id": "perf-seo",
+      "icon": " ",
+      "name": "Full Site",
+      "tech": "React, TypeScript, Vite, Tailwind CSS, Framer Motion",
+      "duration": "2 - 4 weeks",
+      "description": " Develop complete websites with multiple pages, custom components, responsive layouts, interactive animations, and optimized performance. Suitable for startups, small businesses, SaaS products, and personal brands looking for a modern web presence.",
+      "isVisible": true
+    }
+  ],
+  "experiencesContent": [
+    {
+      "id": "web-designer-high",
+      "role": "Web Developer",
+      "company": "Acetore Indonesia",
+      "years": "2023 – Present",
+      "desc": "Building and maintaining web applications using modern frontend and backend technologies, focusing on scalability, performance, and user experience.",
+      "logoUrl": "/images/content/85b4bd8585684885.jpg",
+      "isVisible": true
+    },
+    {
+      "id": "framer-dev",
+      "role": "Web Developer",
+      "company": "Kolese de Britto",
+      "years": "2023",
+      "desc": "Built Laravel-based systems for data collection and payment processing, including responsive UI development, MySQL integration, and backend support.",
+      "logoUrl": "https://psb.debritto.sch.id/img/img/psbdebritto.png",
+      "isVisible": true
+    }
+  ],
+  "faqsContent": [
+    {
+      "id": "faq-specialty",
+      "question": "What do you specialize in?",
+      "answer": "I specialize in crafting scalable digital products that combine clean engineering principles with practical business solutions. My focus lies in full-stack web development, system architecture, and data-driven technologies, ensuring every application is reliable, maintainable, and built for growth. My typical workflows utilize Laravel, React, Python, Java, MySQL, Git, and cloud-based deployment environments.",
+      "isVisible": true
+    },
+    {
+      "id": "faq-cost",
+      "question": "How much does a typical website cost?",
+      "answer": "Every design is customized to fulfill exact creative goals. Swiss-style bespoke informational websites typically start from $20.",
+      "isVisible": true
+    },
+    {
+      "id": "faq-duration",
+      "question": "How long does it take to complete a website?",
+      "answer": "A standard landing page or 5-page minimalist portfolio takes between 3 to 5 weeks from conceptual alignment to deployment. More involved design directories and digital products take about 6 to 8 weeks.",
+      "isVisible": true
+    },
+    {
+      "id": "faq-maintenance",
+      "question": "Do you offer website maintenance services?",
+      "answer": "Yes, I offer dedicated monthly maintenance support. This covers ongoing CMS updates, regular performance and search index audits, speed profiling, and rapid content edits to keep your digital site sharp and current.",
+      "isVisible": false
+    },
+    {
+      "id": "faq-branding",
+      "question": "Can you help with branding and logo design as well?",
+      "answer": "Absolutely. I view typography and space as vital components of a brand's narrative. I shape complete typography manuals, logo marks, monochromatic visual schemes, and layout rules that represent pure Swiss functionality.",
+      "isVisible": false
+    },
+    {
+      "id": "faq-process",
+      "question": "How do we get started, and what's your process?",
+      "answer": "We begin with a scope-alignment talk. Next, we outline structure, map typeface systems, compile real assets, construct high-fidelity templates in Figma, develop the responsive codebase, and carefully run tests prior to launch.",
+      "isVisible": false
+    }
+  ],
+  "aboutContent": {
+    "title": "About Geraldy Yobel",
+    "subtitle": "05 // BIO & CREATIVE ORIGIN",
+    "imageUrl": "/images/content/ecafc4228e9e9443.jpg",
+    "bioPara": "I'm Geraldy Yobel, a 25-year-old Full-Stack Developer based in Indonesia. My journey in software development has led me to work on web applications, information systems, and machine learning projects, shaping my approach to technology and problem-solving. I combine technical precision with a passion for innovation, creating digital solutions that are both functional and user-focused.",
+    "philosophyLabel": "Core Philosophy:",
+    "philosophyText": "Stripping away the decorative fluff. In my studio, whitespace behaves with strict architectural purpose. Beautiful layouts speak louder than animations, and every single pixel aligns back to a modular division.",
+    "xLink": "https://www.instagram.com/geraldyyobel",
+    "xLinkLabel": "Find me on Instagram"
+  },
+  "contactContent": {
+    "label": "06 // INITIATE DIALOGUE",
+    "heading": "Available for freelance projects, now booking for June.",
+    "subtext": "If you'd like to chat about a potential collaboration, please get in touch. Let's carve out something beautiful.",
+    "email": "geraldyyobel17@gmail.com",
+    "emailLabel": "geraldyyobel17@gmail.com"
+  },
+  "sectionVisibility": {
+    "work": true,
+    "services": true,
+    "experience": true,
+    "faq": true,
+    "about": true,
+    "contact": true
+  },
+  "socialLinks": [
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "url": "https://www.instagram.com/geraldyyobel",
+      "isEnabled": true
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "url": "https://youtube.com",
+      "isEnabled": false
+    },
+    {
+      "id": "test-soc-2",
+      "name": "Test",
+      "url": "Test",
+      "isEnabled": false
+    }
+  ],
+  "siteConfig": {
+    "faviconUrl": "/images/content/911be92c03f1ae4f.png"
+  }
+}
